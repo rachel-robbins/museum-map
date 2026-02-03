@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+env/
+venv/
+
+# Data files (you might not want to commit large datasets)
+*.csv
+data/*.json
+
+# OS files
+.DS_Store
+
